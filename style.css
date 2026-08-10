@@ -1,0 +1,38 @@
+header{
+    background-color: rgb(252, 101, 0);
+    color: beige;
+    text-align: center;
+    max-width: 100%;
+    margin: 0 auto;
+    border: 5px solid #ff8800;
+    padding: 16px;
+}
+
+main{
+    background-color: aliceblue;
+    color: rgb(243, 130, 0);
+    text-align: center;
+    max-width: 100%;
+    margin: 0 auto;
+    border: 5px solid #f16d00;
+    padding: 16px;
+    
+}
+
+.artigo-autor{
+    font-weight:bold ;
+}
+img{
+    height: 100px;
+    width: 150px;
+}
+
+footer{
+    background-color: rgb(230, 114, 5);
+    color: beige;
+    text-align: center;
+    max-width: 100% ;
+    margin: 0 auto;
+    border: 5px solid #e87c17;
+    padding: 16px;
+}
